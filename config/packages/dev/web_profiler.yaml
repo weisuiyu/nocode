@@ -1,0 +1,8 @@
+framework:
+    profiler:
+        only_exceptions: false
+        collect: true
+
+web_profiler:
+    toolbar: false
+    intercept_redirects: false

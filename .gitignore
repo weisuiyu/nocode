@@ -1,0 +1,45 @@
+###> symfony/framework-bundle ###
+/.env.local
+/.env.local.php
+/var/cache/
+/var/log/
+###< symfony/framework-bundle ###
+
+###> phpunit/phpunit ###
+/.phpunit.result.cache
+###< phpunit/phpunit ###
+
+###> symfony/phpunit-bridge ###
+.phpunit.result.cache
+.phpunit.cache/
+###< symfony/phpunit-bridge ###
+
+###> doctrine/doctrine-bundle ###
+###< doctrine/doctrine-bundle ###
+
+###> doctrine/doctrine-migrations-bundle ###
+###< doctrine/doctrine-migrations-bundle ###
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Composer
+/vendor/
+composer.lock
+symfony.lock
+compose.override.yaml
+
+# Auto-generated files
+.php-cs-fixer.cache
+.env.dev
+.env.test
+
+# Local development
+/var/data.db
